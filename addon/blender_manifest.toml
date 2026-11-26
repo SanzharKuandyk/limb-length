@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "limb_length"
+version = "1.1.0"
+name = "Limb Length"
+tagline = "Resize a mesh segment between two points"
+maintainer = "Limb Length contributors"
+type = "add-on"
+tags = ["Mesh"]
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/"]
